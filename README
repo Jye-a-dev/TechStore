@@ -1,0 +1,20 @@
+# 📦 TechStore Full Project Structure
+===========================================
+Dự án **TechStore** gồm hai phần:  
+- **Server (PHP + MySQL)** chạy trong **XAMPP**  
+- **Client (Next.js + TypeScript)** chạy trên **localhost**
+========================================================
+Toàn bộ được đặt trong thư mục:
+xampp/htdocs/TechStore
+---
+## 🔹 1. Cấu trúc tổng thể
+TechStore
+├─ server/ # Backend PHP (API + Database)
+├─ client/ # Frontend Next.js
+└─ shopbandocongnghe.sql # Database gốc (dùng để import vào MySQL)
+
+========================================================
+=> Để quản trị:
+Khi đã tạo tài khoản đầu tiên, vào admin MySQL chọn database shopbandocongnghe bảng users đổi role thành admin xong sau đó logout và login lại. 
+=> Dữ liệu:
+Khi thành công, dữ liệu sẽ trống vì không có, nếu là admin hãy nhập vô bằng giao diện đã crud sẵn trong /admin.

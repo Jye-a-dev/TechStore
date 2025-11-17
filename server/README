@@ -1,0 +1,39 @@
+📄 TechStore Server Documentation
+🔹 Cách chạy server
+1.Tải về: Download toàn bộ folder Server trong project.
+2.Import vào XAMPP: Copy folder vào xampp/htdocs/project.
+3.Import database: Mở MySQL và chạy file sql.
+4.Cấu hình database: Chỉnh lại thông tin trong server/config/database.php cho phù hợp với môi trường local.
+5.Khởi chạy XAMPP: Mở XAMPP (Apache + MySQL) và truy cập server.
+
+✅ Sau khi hoàn tất, server đã sẵn sàng hoạt động trên môi trường local.
+=================================================================================
+🔹 Cấu trúc folder
+server
+│
+├── config
+│   └── database.php           # Cấu hình kết nối database
+│
+├── controller
+│   ├── orderController.php    # Xử lý logic đơn hàng
+│   ├── productController.php  # Xử lý logic sản phẩm
+│   ├── purchaseItemsController.php # Xử lý logic chi tiết đơn hàng
+│   └── userController.php     # Xử lý logic người dùng
+│
+├── model
+│   ├── Product.php            # Model sản phẩm
+│   └── User.php               # Model người dùng
+│
+├── routes
+│   ├── api.php                # Điểm entry API
+│   ├── orders.php             # Routes cho đơn hàng
+│   ├── products.php           # Routes cho sản phẩm
+│   ├── purchaseItems.php      # Routes cho chi tiết đơn hàng
+│   └── users.php              # Routes cho người dùng
+│
+├── index.php                  # File chính khởi chạy server
+├── README                     # Hướng dẫn sử dụng
+├── shopbandocongnghe.png          # Sơ đồ ERD
+└── shopbandocongnghe.sql              # File database
+=======================================================================================
+Mysql => config => [model] => controllers => routes(api) =>  FE(hook)

@@ -1,0 +1,45 @@
+==========================================================
+🔹 Cách chạy client
+
+1. Tải toàn bộ thư mục Client.
+2. Mở terminal → chạy npm install.
+3. Khởi động XAMPP (Apache + MySQL) cho backend PHP.
+4. Chạy npm run dev → mở liên kết local trên terminal.
+✅ Hoàn tất, client chạy trên môi trường local.
+============================================================
+🔹 Cấu trúc thư mục (rút gọn)
+client
+ ├─ app
+ │   ├─ (admin)
+ │   │   ├─ admin/{dashboard,orders,products,users}/page.tsx
+ │   │   └─ layout.tsx
+ │   ├─ (auth)
+ │   │   ├─ auth/{login,register}/page.tsx
+ │   │   └─ layout.tsx
+ │   ├─ (main)
+ │   │   ├─ {aboutus,cart,contact,shop}/page.tsx
+ │   │   ├─ layout.tsx
+ │   │   └─ page.tsx
+ │   └─ globals.css
+ ├─ components
+ │   ├─ layout/{admin,auth,user}/...
+ │   └─ pages/
+ │       ├─ aboutPage/
+ │       ├─ admin{Order,Product,User}Page/
+ │       ├─ auth/
+ │       ├─ cartPage/
+ │       ├─ contactPage/
+ │       ├─ dashboardPage/
+ │       ├─ homePage/
+ │       └─ shopPage/
+ ├─ hooks/
+ │   ├─ use{Auth,Cart,CurrentUser,Orders,Products,PurchaseItems,User,UserRole,AllowRole}.ts
+ ├─ public/
+ │   ├─ Logo.png
+ │   ├─ Khoa.png
+ │   ├─ Loc.jpg
+ │   └─ Hoang.jpg
+ ├─ package.json
+ ├─ next.config.ts
+ ├─ tsconfig.json
+ └─ README

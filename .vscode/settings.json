@@ -1,0 +1,12 @@
+{
+    "draw.folder.structure.exclude": [
+        "**/node_modules",
+        "**/.git",
+        "**/.next",
+        "**/dist",
+        "**/out",
+        "**/build",
+        "**/.vscode",
+        "**/*.log"
+    ]
+}
